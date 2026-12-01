@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>延期查询 · 演示</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">ERP 演示系统</div>
+      <nav>
+        <a class="nav-item" href="#">销售管理</a>
+        <a class="nav-item" href="#">生产管理</a>
+        <a class="nav-item active" href="index.html">延期查询</a>
+      </nav>
+      <p class="org">当前组织：英科1厂</p>
+    </aside>
+    <main class="main">
+      <header class="top">
+        <h1>延期查询</h1>
+        <span class="badge demo">演示 DEMO</span>
+      </header>
+      <p class="demo-tip">本页为延期环节查询原型，数据为需求文档中的验收样例，<strong>非实时 ERP</strong>。正式版将部署在公司内网并对接 https://erp.datynk.com 。</p>
+
+      <section class="filters card">
+        <div class="filter-row">
+          <label>销售订单号<input id="f-order" type="text" placeholder="精确匹配" /></label>
+          <label>客户<input id="f-customer" type="text" placeholder="名称或简称" /></label>
+          <label>交货日期起<input id="f-start" type="date" /></label>
+          <label>交货日期止<input id="f-end" type="date" /></label>
+        </div>
+        <div class="filter-row">
+          <label>物料编码<textarea id="f-materials" rows="2" placeholder="多个用逗号或换行"></textarea></label>
+          <label>规格型号<input id="f-spec" type="text" placeholder="× x X 会按 * 查" /></label>
+          <label class="checkbox"><input id="f-overdue" type="checkbox" checked /> 只看已过交期且未出完</label>
+          <button id="btn-search" type="button" class="primary">查询</button>
+          <button id="btn-reset" type="button" class="ghost">重置</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <p class="stock-note">库存未按行拆分，不能当成各行可发量。</p>
+        <div class="table-wrap">
+          <table id="result-table">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="meta" id="result-meta"></p>
+      </section>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app-list.js"></script>
+</body>
+</html>
