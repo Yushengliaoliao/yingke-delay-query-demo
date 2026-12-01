@@ -4,9 +4,11 @@
 
 ## 在线地址
 
-部署后访问：
+GitHub Pages（**国内业务同事常无法打开**，仅作备份）：
 
 `https://yushengliaoliao.github.io/yingke-delay-query-demo/`
+
+试用请优先看 **`试用发布说明.md`**：局域网静态服务、码云 Pages、离线 zip。
 
 ## 说明
 
